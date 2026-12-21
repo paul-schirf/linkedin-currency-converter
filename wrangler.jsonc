@@ -1,0 +1,6 @@
+{
+  "name": "linkedin-currency-converter",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-21",
+  "rules": [{ "type": "Text", "globs": ["**/*.csv"], "fallthrough": true }]
+}
